@@ -1,0 +1,3 @@
+Q1: Package has needs: test because it acts as a safety measure incase something breaks or is coded wrong. if one fails, package does not run
+Q2: continuous delivery makes sure software is always ready to ship out but needs manual approval whereas continuous deployment skips the manual approval
+Q3: Github actions does not check if something is wrong before deployment. Jenkins goes through the manula review before deployment/shipment of software
